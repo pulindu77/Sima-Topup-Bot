@@ -34,12 +34,12 @@ PAYMENT_METHODS = {
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keyboard = [
-        [InlineKeyboardButton("🎮 Mobile Games Topup", callback_data='service_games')],
-        [InlineKeyboardButton("⚡ Fast VPN Servers", callback_data='service_vpn')],
-        [InlineKeyboardButton("💻 PC Optimization", callback_data='service_pc')]
+        [InlineKeyboardButton("🎮 𝗠𝗼𝗯𝗶𝗹𝗲 𝗚𝗮𝗺𝗲𝘀 𝗧𝗼𝗽𝘂𝗽", callback_data='service_games')],
+        [InlineKeyboardButton("⚡ 𝗙𝗮𝘀𝘁 𝗩𝗣𝗡 𝗦𝗲𝗿𝘃𝗲𝗿𝘀", callback_data='service_vpn')],
+        [InlineKeyboardButton("💻 𝗣𝗖 𝗢𝗽𝘁𝗶𝗺𝗶𝘇𝗮𝘁𝗶𝗼𝗻", callback_data='service_pc')]
     ]
     await update.message.reply_text(
-        "ආයුබෝවන්! 👋\n\nSima Topup Service වලට සාදරයෙන් පිළිගන්නවා\nමගෙන් ඔබට ලැබෙන Services:",
+        "𝗪𝗲𝗹𝗰𝗼𝗺𝗲! 👋\n\n𝗦𝗶𝗺𝗮 𝗧𝗼𝗽𝘂𝗽 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 වලට සාදරයෙන් පිළිගන්නවා\nමගෙන් ඔබට ලැබෙන 𝗦𝗲𝗿𝘃𝗶𝗰𝗲𝘀:",
         reply_markup=InlineKeyboardMarkup(keyboard)
     )
     return SERVICE
@@ -61,10 +61,10 @@ async def service_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await query.edit_message_text("🎮 Game එකක් තෝරන්න:", reply_markup=InlineKeyboardMarkup(keyboard))
         return GAME_SELECT
     elif service == 'service_vpn':
-        await query.edit_message_text("⚡ Fast VPN Servers\n1 Month - Rs.800\n3 Month - Rs.2000\nContact Admin")
+        await query.edit_message_text("⚡ Fast VPN Servers\n𝑪𝒐𝒏𝒕𝒂𝒄𝒕 𝑨𝒅𝒎𝒊𝒏")
         return SERVICE
     elif service == 'service_pc':
-        await query.edit_message_text("💻 PC Optimization Service\nRemote Support - Rs.1500\nContact Admin")
+        await query.edit_message_text("💻 PC Optimization Service\nRemote Support - Rs.2500\n𝑪𝒐𝒏𝒕𝒂𝒄𝒕 𝑨𝒅𝒎𝒊𝒏")
         return SERVICE
 
 async def back_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):

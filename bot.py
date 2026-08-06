@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ConversationHandler, ContextTypes
 
-TOKEN = "8854954378:AAE9YCbdEJmYkfpOzf8yUa9rNPW6RWtZCoM" #
+TOKEN = "8854954378:AAHrYr9bfZBi4gM7ymuq96Ohu2h1NP8VYpY" #
 ADMIN_ID = 8393419880 #
 
 # States

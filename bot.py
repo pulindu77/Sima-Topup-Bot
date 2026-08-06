@@ -11,18 +11,18 @@ GAMES = {
     'codm': {
         'name': 'Call Of Duty Mobile',
         'packs': {
-            'cp80': '80 CP - Rs.350', 'cp400': '400 CP - Rs.1,650', 'cp800': '800 CP - Rs.3,200',
-            'cp1600': '1,600 CP - Rs.6,200', 'cp2400': '2,400 CP - Rs.9,000', 'cp4000': '4,000 CP - Rs.14,500',
-            'cp8800': '8,800 CP - Rs.31,000', 'battlepass': 'Battle Pass - Rs.1,900', 'bp_plus': 'Battle Pass + - Rs.3,800'
+            'cp80': '80 CP - Rs.300', 'cp420': '420 CP - Rs.1,450', 'cp880': '880 CP - Rs.2,900',
+            'cp2400': '2,400 CP - Rs.7,500', 'cp5000': '5,000 CP - Rs.14,500',
+            'cp10800': '10,800 CP - Rs.29,000', 'battlepass': 'Battle Pass - Rs.800', 'bp_plus': 'Battle Pass + - Rs.1,850'
         }
     },
     'ff': {
         'name': 'Free Fire',
         'packs': {
-            'd25': '25 Diamonds - Rs.90', 'd50': '50 Diamonds - Rs.170', 'd100': '100 Diamonds - Rs.320',
-            'd310': '310 Diamonds - Rs.950', 'd520': '520 Diamonds - Rs.1,550', 'd1060': '1060 Diamonds - Rs.3,100',
-            'd2180': '2180 Diamonds - Rs.6,200', 'weekly': 'Weekly Membership - Rs.750',
-            'monthly': 'Monthly Membership - Rs.2,900', 'levelup': 'Level Up Pass - Rs.350'
+            'd25': '25 Diamonds - Rs.90','d100': '100 Diamonds - Rs.340',
+            'd310': '310 Diamonds - Rs.1,030', 'd520': '520 Diamonds - Rs.1,720', 'd1060': '1060 Diamonds - Rs.3,380',
+            'd2180': '2180 Diamonds - Rs.6,840', 'weekly': 'Weekly Membership - Rs.590',
+            'monthly': 'Monthly Membership - Rs.2,950', 'levelup': 'Level Up Pass - Rs.1600'
         }
     }
 }
